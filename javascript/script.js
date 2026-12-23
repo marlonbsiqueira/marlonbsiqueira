@@ -207,6 +207,7 @@ document.addEventListener("DOMContentLoaded", () => {
         form_message:       "Fique à vontade para partilhar o que tiver em mente",
         form_btn:           "Enviar Mensagem",
         form_note:          "Respondo normalmente dentro de um dia útil.",
+        form_privacy:       "Os seus dados servem apenas para responder à sua mensagem. O formulário é entregue pelo Web3Forms; nada é vendido nem usado para marketing.",
         footer_tagline:     "Finance Transformation Lead · SAP S/4HANA · Automação · IA",
         footer_copy:        "Todos os direitos reservados"
         }
